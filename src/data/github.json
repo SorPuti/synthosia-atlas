@@ -1,16 +1,25 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-11T03:50:48.574Z",
+  "checkedAt": "2026-11-19T15:41:31.475Z",
   "source": "github",
   "repos": [
     {
+      "name": "openidea-collab",
+      "description": "Real-time collaboration plugin for OpenIDEA IDE — file sync, presence panel, HTTP long-poll",
+      "language": "Rust",
+      "url": "https://github.com/SorPuti/openidea-collab",
+      "stars": 0,
+      "createdAt": "2026-11-09T19:05:23.000Z",
+      "pushedAt": "2026-11-14T22:37:37.000Z"
+    },
+    {
       "name": "synthosia-atlas",
       "description": "",
-      "language": "CSS",
+      "language": "TypeScript",
       "url": "https://github.com/SorPuti/synthosia-atlas",
       "stars": 0,
       "createdAt": "2026-11-11T03:47:31.000Z",
-      "pushedAt": "2026-11-11T03:48:28.000Z"
+      "pushedAt": "2026-11-11T04:24:50.000Z"
     },
     {
       "name": "SorPuti",
@@ -20,24 +29,6 @@
       "stars": 3,
       "createdAt": "2021-12-10T20:15:32.000Z",
       "pushedAt": "2026-11-11T03:04:34.000Z"
-    },
-    {
-      "name": "openidea-collab",
-      "description": "Real-time collaboration plugin for OpenIDEA IDE — file sync, presence panel, HTTP long-poll",
-      "language": "Rust",
-      "url": "https://github.com/SorPuti/openidea-collab",
-      "stars": 0,
-      "createdAt": "2026-11-09T19:05:23.000Z",
-      "pushedAt": "2026-11-11T02:55:08.000Z"
-    },
-    {
-      "name": "byte-to-byte-learning",
-      "description": "",
-      "language": "Python",
-      "url": "https://github.com/SorPuti/byte-to-byte-learning",
-      "stars": 0,
-      "createdAt": "2026-11-10T20:53:50.000Z",
-      "pushedAt": "2026-11-10T23:00:13.000Z"
     },
     {
       "name": "talkweave",
