@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-19T15:41:31.475Z",
+  "checkedAt": "2026-11-20T15:23:45.344Z",
   "source": "github",
   "repos": [
+    {
+      "name": "synthosia-atlas",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/SorPuti/synthosia-atlas",
+      "stars": 0,
+      "createdAt": "2026-11-11T03:47:31.000Z",
+      "pushedAt": "2026-11-19T15:41:32.000Z"
+    },
     {
       "name": "openidea-collab",
       "description": "Real-time collaboration plugin for OpenIDEA IDE — file sync, presence panel, HTTP long-poll",
@@ -11,15 +20,6 @@
       "stars": 0,
       "createdAt": "2026-11-09T19:05:23.000Z",
       "pushedAt": "2026-11-14T22:37:37.000Z"
-    },
-    {
-      "name": "synthosia-atlas",
-      "description": "",
-      "language": "TypeScript",
-      "url": "https://github.com/SorPuti/synthosia-atlas",
-      "stars": 0,
-      "createdAt": "2026-11-11T03:47:31.000Z",
-      "pushedAt": "2026-11-11T04:24:50.000Z"
     },
     {
       "name": "SorPuti",
